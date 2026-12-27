@@ -1,0 +1,92 @@
+{
+ "baseline_dev": {
+  "hit": [
+   9,
+   9
+  ],
+  "correct": [
+   3,
+   9
+  ],
+  "abstain": [
+   2,
+   3
+  ],
+  "archived": 0,
+  "failed": [
+   "C04 What is the overdue fine per book per day? -> answer The maximum overdue fine",
+   "C07 When must a damaged kit be reported? -> answer Damaged kits must",
+   "C10 When does the media lab close on weekdays? -> answer The media lab opens at 09:00 on weekdays.",
+   "C13 What is the maximum project grant per semester? -> answer students to apply for the project grant.",
+   "C16 Is the re-evaluation fee refunded if my mark goes up? -> abstain ",
+   "C19 What attendance percentage is needed for the end-semester exam? -> answer the end-semester exam.",
+   "C28 Are library fines waived this month? -> answer books must be reported at the library desk."
+  ]
+ },
+ "baseline_held": {
+  "hit": [
+   17,
+   17
+  ],
+  "correct": [
+   7,
+   17
+  ],
+  "abstain": [
+   6,
+   7
+  ],
+  "archived": 0,
+  "failed": [
+   "C02 How many books can third-year students borrow? -> answer Second- and third-year students may borrow 4",
+   "C03 Can reserve copies be taken out of the library? -> answer Reserve copies are for use inside the library.",
+   "C05 What is the maximum overdue fine per book? -> answer The maximum overdue fine",
+   "C06 How long can I borrow a Raspberry Pi kit? -> answer Students may borrow one Arduino or Raspberry Pi kit at a time",
+   "C09 By what time must hostel day guests leave? -> answer Day guests must leave the",
+   "C11 How far ahead can media lab bookings be made? -> answer Media lab bookings are made on the lab portal",
+   "C14 Who receives project grant applications? -> answer students to apply for the project grant.",
+   "C17 Until when is the reading room open during exam weeks? -> answer The reading room closes at 20:00.",
+   "C20 When should I submit a medical leave certificate? -> answer Medical leave must be supported by a certificate submitted",
+   "C23 How much does colour printing cost per page? -> abstain ",
+   "C27 What is the Wi-Fi password for the library? -> answer Wi-Fi is"
+  ]
+ },
+ "improved_dev": {
+  "hit": [
+   9,
+   9
+  ],
+  "correct": [
+   9,
+   9
+  ],
+  "abstain": [
+   2,
+   3
+  ],
+  "archived": 0,
+  "failed": [
+   "C28 Are library fines waived this month? -> answer Overdue library books cost INR 5 per book per calendar day."
+  ]
+ },
+ "improved_held": {
+  "hit": [
+   17,
+   17
+  ],
+  "correct": [
+   15,
+   17
+  ],
+  "abstain": [
+   6,
+   7
+  ],
+  "archived": 0,
+  "failed": [
+   "C03 Can reserve copies be taken out of the library? -> answer Reserve copies are for use inside the library.",
+   "C14 Who receives project grant applications? -> answer Registered student project teams may apply for a project grant of up to INR 15,000 per semester.",
+   "C27 What is the Wi-Fi password for the library? -> answer Wi-Fi is available throughout the library."
+  ]
+ }
+}

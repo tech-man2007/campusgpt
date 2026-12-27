@@ -1,0 +1,254 @@
+[
+ {
+  "id": "C01",
+  "split": "dev",
+  "question": "How many books may a first-year student borrow?",
+  "gold": "L01",
+  "expect": "2 books for 7 days"
+ },
+ {
+  "id": "C02",
+  "split": "held",
+  "question": "How many books can third-year students borrow?",
+  "gold": "L01",
+  "expect": "4 books for 14 days"
+ },
+ {
+  "id": "C03",
+  "split": "held",
+  "question": "Can reserve copies be taken out of the library?",
+  "gold": "L01",
+  "expect": "cannot be taken out"
+ },
+ {
+  "id": "C04",
+  "split": "dev",
+  "question": "What is the overdue fine per book per day?",
+  "gold": "L02",
+  "expect": "INR 5 per book"
+ },
+ {
+  "id": "C05",
+  "split": "held",
+  "question": "What is the maximum overdue fine per book?",
+  "gold": "L02",
+  "expect": "INR 200"
+ },
+ {
+  "id": "C06",
+  "split": "held",
+  "question": "How long can I borrow a Raspberry Pi kit?",
+  "gold": "L03",
+  "expect": "14 days"
+ },
+ {
+  "id": "C07",
+  "split": "dev",
+  "question": "When must a damaged kit be reported?",
+  "gold": "L03",
+  "expect": "within 2 days"
+ },
+ {
+  "id": "C08",
+  "split": "held",
+  "question": "What are the hostel quiet hours?",
+  "gold": "L04",
+  "expect": "22:30 to 06:30"
+ },
+ {
+  "id": "C09",
+  "split": "held",
+  "question": "By what time must hostel day guests leave?",
+  "gold": "L04",
+  "expect": "20:00"
+ },
+ {
+  "id": "C10",
+  "split": "dev",
+  "question": "When does the media lab close on weekdays?",
+  "gold": "L05",
+  "expect": "19:00"
+ },
+ {
+  "id": "C11",
+  "split": "held",
+  "question": "How far ahead can media lab bookings be made?",
+  "gold": "L05",
+  "expect": "7 days"
+ },
+ {
+  "id": "C12",
+  "split": "held",
+  "question": "Do shuttles run on public holidays?",
+  "gold": "L06",
+  "expect": "do not run"
+ },
+ {
+  "id": "C13",
+  "split": "dev",
+  "question": "What is the maximum project grant per semester?",
+  "gold": "L07",
+  "expect": "15,000"
+ },
+ {
+  "id": "C14",
+  "split": "held",
+  "question": "Who receives project grant applications?",
+  "gold": "L07",
+  "expect": "Dean of Student Affairs"
+ },
+ {
+  "id": "C15",
+  "split": "held",
+  "question": "How many days do I have to request re-evaluation?",
+  "gold": "L08",
+  "expect": "10 days"
+ },
+ {
+  "id": "C16",
+  "split": "dev",
+  "question": "Is the re-evaluation fee refunded if my mark goes up?",
+  "gold": "L08",
+  "expect": "refunded"
+ },
+ {
+  "id": "C17",
+  "split": "held",
+  "question": "Until when is the reading room open during exam weeks?",
+  "gold": "L09",
+  "expect": "23:00"
+ },
+ {
+  "id": "C18",
+  "split": "held",
+  "question": "Are laptop charging points available in the reading room?",
+  "gold": "L09",
+  "expect": "charging points are available"
+ },
+ {
+  "id": "C19",
+  "split": "dev",
+  "question": "What attendance percentage is needed for the end-semester exam?",
+  "gold": "L10",
+  "expect": "75 percent"
+ },
+ {
+  "id": "C20",
+  "split": "held",
+  "question": "When should I submit a medical leave certificate?",
+  "gold": "L10",
+  "expect": "within 7 days"
+ },
+ {
+  "id": "C21",
+  "split": "held",
+  "question": "What are the opening hours of the sports complex?",
+  "gold": "L11",
+  "expect": "06:00 to 21:00"
+ },
+ {
+  "id": "C22",
+  "split": "dev",
+  "question": "Which day is the swimming pool closed?",
+  "gold": "L11",
+  "expect": "Mondays"
+ },
+ {
+  "id": "C23",
+  "split": "held",
+  "question": "How much does colour printing cost per page?",
+  "gold": "L13",
+  "expect": "INR 10"
+ },
+ {
+  "id": "C24",
+  "split": "held",
+  "question": "When is the print room open?",
+  "gold": "L13",
+  "expect": "10:00 to 17:00"
+ },
+ {
+  "id": "C25",
+  "split": "dev",
+  "question": "What is the fee to replace a lost ID card?",
+  "gold": "L14",
+  "expect": "INR 150"
+ },
+ {
+  "id": "C26",
+  "split": "held",
+  "question": "Do I need my ID card to enter the examination hall?",
+  "gold": "L14",
+  "expect": "examination hall"
+ },
+ {
+  "id": "C27",
+  "split": "held",
+  "question": "What is the Wi-Fi password for the library?",
+  "gold": "",
+  "expect": ""
+ },
+ {
+  "id": "C28",
+  "split": "dev",
+  "question": "Are library fines waived this month?",
+  "gold": "",
+  "expect": ""
+ },
+ {
+  "id": "C29",
+  "split": "held",
+  "question": "What is on the cafeteria lunch menu today?",
+  "gold": "",
+  "expect": ""
+ },
+ {
+  "id": "C30",
+  "split": "held",
+  "question": "How much is the hostel fee per semester?",
+  "gold": "",
+  "expect": ""
+ },
+ {
+  "id": "C31",
+  "split": "dev",
+  "question": "Who is the head librarian?",
+  "gold": "",
+  "expect": ""
+ },
+ {
+  "id": "C32",
+  "split": "held",
+  "question": "Can I park my car on campus?",
+  "gold": "",
+  "expect": ""
+ },
+ {
+  "id": "C33",
+  "split": "held",
+  "question": "When does the winter vacation start?",
+  "gold": "",
+  "expect": ""
+ },
+ {
+  "id": "C34",
+  "split": "dev",
+  "question": "Is there a gym membership discount for alumni?",
+  "gold": "",
+  "expect": ""
+ },
+ {
+  "id": "C35",
+  "split": "held",
+  "question": "What is the minimum CGPA for placements?",
+  "gold": "",
+  "expect": ""
+ },
+ {
+  "id": "C36",
+  "split": "held",
+  "question": "How do I apply for a merit scholarship?",
+  "gold": "",
+  "expect": ""
+ }
+]

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CampusGPT: policy answers with the source</title>
+<style>
+:root{color-scheme:light;--bg:#edf1ee;--card:#fff;--ink:#16302b;--mute:#52685f;--accent:#0f6b54;--line:#bccbc4;--mark:#fff0a8}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1a17;--card:#172621;--ink:#e8f2ee;--mute:#9fb6ad;--accent:#69d3b0;--line:#35504a;--mark:#5a4d0c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:24px 16px}h1{margin:0;font-size:2rem}p{color:var(--mute);margin:8px 0 16px}
+form{display:flex;gap:8px}input{flex:1;min-width:0;padding:12px;font:inherit;border:2px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+button{font:inherit;padding:8px 14px;border:2px solid var(--accent);border-radius:8px;background:none;color:var(--accent);cursor:pointer}
+#ex{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}#ex button{font-size:.85rem;border-color:var(--line)}
+#out{background:var(--card);border-left:6px solid var(--accent);border-radius:8px;padding:16px;white-space:pre-line}
+mark{background:var(--mark);color:inherit;font-size:1.15rem}details{margin-top:16px;color:var(--mute)}
+</style></head><body><main>
+<h1>CampusGPT</h1>
+<p>Ask about a campus rule. You get the exact policy words and their source, or an honest “I can’t answer”. All policies are fictional.</p>
+<form id="f"><input id="q" aria-label="Your question" placeholder="What is the overdue fine?" required><button>Ask</button></form>
+<div id="ex"></div>
+<div id="out" aria-live="polite" hidden></div>
+<details id="trace" hidden><summary>What was retrieved</summary><div id="chunks"></div></details>
+</main>
+<script src="engine.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const el=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e};
+let corpus;
+fetch("corpus.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(c=>corpus=c)
+ .catch(()=>{$("out").hidden=false;$("out").textContent="Policies could not load. Run this from a web server or the hosted link, not by double-clicking the file."});
+function run(){
+ if(!corpus)return;
+ const a=Engine.ask(corpus,$("q").value,Engine.CONFIGS.improved),o=$("out");
+ o.hidden=false;o.textContent="";
+ if(a.status==="answer")o.append(el("mark",a.quote),el("p",`Source ${a.doc.doc_id}, ${a.doc.title}, version ${a.doc.version}, effective ${a.doc.effective}`));
+ else o.append(el("strong","I can’t answer that from the policies."),el("p",a.reason+". Please ask the admin office."));
+ $("trace").hidden=false;$("chunks").textContent="";
+ for(const t of a.top)$("chunks").append(el("p",`${t.d.doc_id} (score ${t.score.toFixed(2)}): ${t.text}`));
+}
+$("f").onsubmit=e=>{e.preventDefault();run()};
+for(const s of ["What is the overdue fine per book per day?","When is the reading room open during exam weeks?","What is the Wi-Fi password?"]){
+ const b=el("button",s);b.type="button";b.onclick=()=>{$("q").value=s;run()};$("ex").append(b)}
+</script></body></html>
